@@ -29,7 +29,7 @@ const Login = () => {
                         <span className="text-3xl font-bold text-white uppercase tracking-tighter">AG</span>
                     </div>
                     <h1 className="text-3xl font-bold text-white tracking-tight">Bienvenue</h1>
-                    <p className="text-slate-400 mt-2">Connectez-vous à Antigravity Web Admin</p>
+                    <p className="text-slate-400 mt-2">Connectez-vous au Panel Web Admin</p>
                 </div>
 
                 <div className="glass p-8 rounded-3xl border border-white/10 shadow-2xl">
@@ -52,7 +52,7 @@ const Login = () => {
                                     value={email}
                                     onChange={(e) => setEmail(e.target.value)}
                                     className="w-full bg-white/5 border border-white/10 rounded-2xl py-3 pl-12 pr-4 text-white placeholder-slate-500 outline-none focus:ring-2 focus:ring-primary-500/50 focus:border-primary-500/50 transition-all duration-300"
-                                    placeholder="admin@antigravity.fr"
+                                    placeholder="admin@admin.fr"
                                 />
                             </div>
                         </div>
@@ -92,7 +92,7 @@ const Login = () => {
                 </div>
 
                 <div className="mt-8 text-center text-slate-500 text-sm">
-                    © {new Date().getFullYear()} Web Antigravity. Tous droits réservés.
+                    © {new Date().getFullYear()} Web Admin. Tous droits réservés.
                 </div>
             </div>
         </div>

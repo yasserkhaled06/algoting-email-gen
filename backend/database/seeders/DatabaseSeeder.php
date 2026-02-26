@@ -17,8 +17,8 @@ class DatabaseSeeder extends Seeder
     {
         // Créer l'admin par défaut
         $admin = User::create([
-            'name'     => 'Administrateur Antigravity',
-            'email'    => 'admin@antigravity.fr',
+            'name'     => 'Administrateur Admin',
+            'email'    => 'admin@admin.fr',
             'password' => Hash::make('secret123'),
             'role'     => 'admin',
             'locale'   => 'fr',
@@ -27,7 +27,7 @@ class DatabaseSeeder extends Seeder
         // Créer un agent de démonstration
         $agent = User::create([
             'name'     => 'Jean Agent',
-            'email'    => 'agent@antigravity.fr',
+            'email'    => 'agent@admin.fr',
             'password' => Hash::make('secret123'),
             'role'     => 'agent',
             'locale'   => 'fr',

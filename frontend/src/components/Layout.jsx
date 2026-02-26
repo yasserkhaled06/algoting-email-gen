@@ -20,7 +20,7 @@ const Layout = ({ children }) => {
             <aside className="w-64 glass border-r border-white/10 flex flex-col">
                 <div className="p-6">
                     <h1 className="text-2xl font-bold bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent">
-                        Antigravity
+                        Admin
                     </h1>
                     <p className="text-xs text-slate-400 mt-1 uppercase tracking-widest">Web Admin</p>
                 </div>

@@ -20,7 +20,7 @@ class EmailTemplateSeeder extends Seeder
                 'name'      => 'Post-appel (compte-rendu)',
                 'category'  => 'post_call',
                 'subject'   => 'Merci pour votre appel — récapitulatif',
-                'body_html' => "Bonjour {{lead.first_name}},<br><br>Merci pour l'échange téléphonique que nous avons eu le **{{call.call_time}}**.<br><br>Voici ce que nous avons retenu de notre conversation :<br>{{call.note}}<br><br>Nous allons étudier votre demande et revenir vers vous très rapidement avec une proposition adaptée à vos besoins.<br><br>En attendant, n'hésitez pas à nous contacter :<br>📧 contact@web-antigravity.fr<br>📞 +33 1 23 45 67 89<br><br>Cordialement,<br>**{{user.name}}**<br>Équipe Web Antigravity",
+                'body_html' => "Bonjour {{lead.first_name}},<br><br>Merci pour l'échange téléphonique que nous avons eu le **{{call.call_time}}**.<br><br>Voici ce que nous avons retenu de notre conversation :<br>{{call.note}}<br><br>Nous allons étudier votre demande et revenir vers vous très rapidement avec une proposition adaptée à vos besoins.<br><br>En attendant, n'hésitez pas à nous contacter :<br>📧 contact@admin.fr<br>📞 +33 1 23 45 67 89<br><br>Cordialement,<br>**{{user.name}}**<br>Équipe Admin",
                 'variables_json' => ['lead.first_name', 'call.call_time', 'call.note', 'user.name'],
             ],
             [
